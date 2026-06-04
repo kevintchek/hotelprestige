@@ -1,0 +1,223 @@
+:root {
+    --primary: #111111;
+    --accent:  #ffc107;
+    --light:   #f8f9fa;
+    --white:   #ffffff;
+    --shadow:  0 10px 30px rgba(0,0,0,.12);
+}
+
+/* ---- Base ---- */
+body { 
+    font-family: 'Poppins', sans-serif; 
+}
+
+/* ---- Navbar ---- */
+.nav-link.active {
+    color: #007bff !important;
+    font-weight: bold !important;
+}
+
+/* ---- Hero pleine page ---- */
+.hero {
+    background: url('../images/banner_bg.jpg') center/cover no-repeat; /* fallback JPG */
+    /* WebP automatique via navigateurs modernes */
+    height: 86vh;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+.hero::before {
+    content: "";
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+.hero-content { 
+    position: relative; 
+    z-index: 2; }
+
+/* ---- Hero mini (pages internes) ---- */
+.hero-small {
+    background: url('../images/banner_bg.jpg') center/cover no-repeat;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    position: relative;
+}
+
+.hero-small::before {
+    content: "";
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-small h1 { 
+    position: relative; 
+    z-index: 2;
+}
+
+/* ---- Section title ---- */
+.section-title { 
+    font-weight: 700; 
+    margin-bottom: 40px; 
+}
+
+/* ---- Room cards ---- */
+.room-card img {
+    height: 230px;
+    object-fit: cover;
+}
+.room-card .card-body h5 { 
+    font-weight: 600; 
+}
+.room-card .price { 
+    font-size: 1.1rem; 
+    font-weight: 700; 
+    color: #ffc107; }
+
+/* ---- Carousel avis ---- */
+.avis-carousel blockquote { 
+    font-size: 1.15rem; 
+    font-style: italic; }
+.stars { 
+    color: #ffc107; 
+    font-size: 1.1rem; 
+    letter-spacing: 2px; 
+}
+
+/* ---- Galerie ---- */
+.gallery-item { position: relative; overflow: hidden; border-radius: 10px; cursor: pointer; }
+.gallery-item img {
+    width: 100%; height: 250px;
+    object-fit: cover;
+    transition: transform .4s, filter .4s;
+    display: block;
+}
+.gallery-item:hover img { transform: scale(1.07); filter: brightness(.7); }
+.gallery-item .overlay {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: opacity .3s;
+}
+.gallery-item:hover .overlay { opacity: 1; }
+.gallery-item .overlay i { color: var(--white); font-size: 2rem; }
+
+/* ---- Formulaire réservation ---- */
+.reservation-box {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 40px;
+    margin-top: -80px;
+    box-shadow: var(--shadow);
+}
+.reservation-box .form-label { font-weight: 500; }
+
+/* ---- Prix summary ---- */
+#priceSummary {
+    background: #fffbea;
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 16px 20px;
+}
+
+/* ---- Contact info ---- */
+.contact-info p { margin-bottom: .8rem; }
+.contact-info i { font-size: 1.3rem; color: var(--accent); margin-right: 8px; }
+
+/* ---- Footer ---- */
+/* Style global du footer */
+footer { 
+    background-color: #111111 !important; 
+    color: #ffffff !important; 
+    padding: 60px 0 30px; 
+}
+
+/* Titres en blanc pur */
+footer h6 { 
+    color: #ffffff;
+    font-weight: 700; 
+    margin-bottom: 20px; 
+    text-transform: uppercase; 
+    letter-spacing: 1.5px; 
+}
+
+/* Liens : gris très clair (#ddd) au lieu de gris moyen (#bbb) */
+footer a { 
+    color: #dddddd; 
+    text-decoration: none; 
+    display: block; 
+    margin-bottom: 8px; 
+    transition: color 0.3s ease;
+}
+
+/* Survol des liens en jaune accent */
+footer a:hover { 
+    color: #ffc107; 
+}
+
+/* Réseaux sociaux */
+footer .social-links a { 
+    display: inline-block; 
+    margin-right: 15px; 
+    font-size: 1.4rem; 
+    color: #ffffff;
+}
+
+/* Ligne du bas */
+.footer-bottom { 
+    border-top: 1px solid #333; 
+    padding-top: 20px; 
+    margin-top: 40px; 
+    font-size: 0.85rem; 
+    color: #aaaaaa; 
+}
+/* ---- Back-to-top ---- */
+#backToTop {
+    position: fixed; bottom: 28px; right: 28px;
+    width: 44px; height: 44px;
+    background: var(--accent); color: var(--primary);
+    border: none; border-radius: 50%;
+    font-size: 1.2rem; cursor: pointer;
+    display: none; align-items: center; justify-content: center;
+    box-shadow: var(--shadow);
+    z-index: 9999; transition: opacity .3s;
+}
+#backToTop.show { display: flex; }
+
+/* ---- Toast notification ---- */
+.toast-container { z-index: 11000; }
+
+/* ---- Admin panel ---- */
+.admin-sidebar { min-height: 100vh; background: var(--primary); padding: 0; }
+.admin-sidebar .nav-link { color: #bbb; padding: 12px 20px; border-radius: 0; }
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active { color: var(--white); background: rgba(255,193,7,.15); border-left: 3px solid var(--accent); }
+.admin-sidebar .brand { padding: 20px; font-size: 1.1rem; font-weight: 700; color: var(--accent); border-bottom: 1px solid #333; }
+.stat-card { border-left: 4px solid var(--accent); }
+
+/* ---- Utilities ---- */
+.text-accent { color: var(--accent) !important; }
+.bg-accent { background: var(--accent) !important; }
+
+
+
+
+
+/* ── WebP backgrounds (navigateurs modernes) ──────────────────────── */
+@supports (background-image: url('x.webp')) {
+  .hero-section,
+  .page-hero {
+    background-image: url('../images/banner_bg.webp');
+  }
+}
