@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Réservez votre chambre à l'Hôtel Prestige de Yaoundé.">
+    <title>Réservation | Hôtel Prestige</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=1.1">
+    <style>
+        body { background: #f8f9fa; }
+        .header {
+            background: url('assets/images/banner_bg.jpg') center/cover no-repeat;
+            height: 40vh;
+            position: relative;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .header::before { content:""; position:absolute; inset:0; background:rgba(0,0,0,.6); }
+        .header > * { position: relative; z-index: 2; text-align: center; }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR (non fixed sur cette page) -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">Hôtel Prestige</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link " href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="chambres.html">Chambres</a></li>
+                <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-warning fw-semibold px-3" href="reservation.html">
+                        </i>Réserver
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<section class="header">
+    <div>
+        <h1 class="display-5 fw-bold">Réserver votre séjour</h1>
+        <p class="lead mb-0">Remplissez le formulaire ci-dessous</p>
+    </div>
+</section>
+
+<!-- FORMULAIRE -->
+<section class="container" style="margin-bottom:60px">
+    <div class="reservation-box">
+
+        <div class="row g-4">
+
+            <!-- Formulaire -->
+            <div class="col-lg-8">
+                <h4 class="fw-bold mb-4"><i class="bi bi-pencil-square text-warning me-2"></i>Formulaire de Réservation</h4>
+
+                <form id="reservationForm" novalidate>
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Nom complet <span class="text-danger">*</span></label>
+                            <input type="text" id="nomClient" class="form-control" placeholder="Kamdem" required minlength="3">
+                            <div class="invalid-feedback">Veuillez entrer votre nom complet.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Email <span class="text-danger">*</span></label>
+                            <input type="email" id="emailClient" class="form-control" placeholder="Kamdem@email.com" required>
+                            <div class="invalid-feedback">Veuillez entrer un email valide.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Téléphone <span class="text-danger">*</span></label>
+                            <input type="tel" id="telClient" class="form-control" placeholder="+237 6 XX XX XX XX" required pattern="[+\d\s\-]{8,}">
+                            <div class="invalid-feedback">Veuillez entrer un numéro valide.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Type de chambre <span class="text-danger">*</span></label>
+                            <select id="roomType" class="form-select" required>
+                                <option value="">Choisir une chambre...</option>
+                                <option value="standard">Chambre Standard — 40 000 FCFA/nuit</option>
+                                <option value="deluxe">Chambre Deluxe — 65 000 FCFA/nuit</option>
+                                <option value="suite">Suite Royale — 120 000 FCFA/nuit</option>
+                            </select>
+                            <div class="invalid-feedback">Veuillez choisir un type de chambre.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Date d'arrivée <span class="text-danger">*</span></label>
+                            <input type="date" id="dateArrivee" class="form-control" required>
+                            <div class="invalid-feedback">Veuillez choisir une date d'arrivée.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Date de départ <span class="text-danger">*</span></label>
+                            <input type="date" id="dateDepart" class="form-control" required>
+                            <div class="invalid-feedback">La date de départ doit être après l'arrivée.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Nombre de personnes <span class="text-danger">*</span></label>
+                            <input type="number" id="nbPersonnes" class="form-control" min="1" max="4" value="1" required>
+                            <div class="invalid-feedback">Entre 1 et 4 personnes.</div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label fw-semibold">Mode de paiement</label>
+                            <select id="modePaiement" class="form-select">
+                                <option value="especes">Espèces à l'arrivée</option>
+                                <option value="mobile_money">Mobile Money (MTN/Orange)</option>
+                                <option value="virement">Virement bancaire</option>
+                            </select>
+                        </div>
+
+                        <div class="col-12">
+                            <label class="form-label fw-semibold">Demandes spéciales (optionnel)</label>
+                            <textarea id="msgClient" class="form-control" rows="3"
+                                placeholder="Chambre non-fumeur, lit bébé, arrivée tardive..."></textarea>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="cguCheck" required>
+                                <label class="form-check-label small" for="cguCheck">
+                                    J'accepte les <a href="#" class="text-warning">conditions générales</a> et la politique d'annulation.
+                                </label>
+                                <div class="invalid-feedback">Vous devez accepter les conditions.</div>
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-warning fw-bold w-100 py-3">
+                                Confirmer ma réservation
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+
+            <!-- Récapitulatif -->
+            <div class="col-lg-4">
+                <div class="bg-light rounded-3 p-4 sticky-top" style="top:20px">
+                    <h5 class="fw-bold mb-3"><i class="bi bi-receipt text-warning me-2"></i>Récapitulatif</h5>
+
+                    <div id="priceSummary" class="d-none mb-3">
+                        <table class="table table-sm small">
+                            <tr>
+                                <td class="text-muted">Chambre</td>
+                                <td id="summaryRoom" class="fw-semibold text-end">—</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Nuits</td>
+                                <td id="nightCount" class="fw-semibold text-end">—</td>
+                            </tr>
+                            <tr>
+                                <td class="text-muted">Prix/nuit</td>
+                                <td id="pricePerNight" class="fw-semibold text-end">—</td>
+                            </tr>
+                            <tr class="table-warning">
+                                <td class="fw-bold">Total</td>
+                                <td class="fw-bold text-end"><span id="totalPrice">—</span> FCFA</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="text-muted small text-center" id="summaryPlaceholder">
+                        <i class="bi bi-info-circle me-1"></i>
+                        Choisissez une chambre et des dates pour voir le total.
+                    </div>
+
+                    <hr>
+                    <h6 class="fw-semibold mb-2">Politique d'annulation</h6>
+                    <ul class="list-unstyled small text-muted">
+                        <li><i class="bi bi-check-circle-fill text-success me-1"></i>Annulation gratuite 48h avant</li>
+                        <li><i class="bi bi-x-circle-fill text-danger me-1"></i>50% si moins de 48h</li>
+                        <li><i class="bi bi-x-circle-fill text-danger me-1"></i>Non remboursable si no-show</li>
+                    </ul>
+                    <hr>
+                    <p class="small text-muted mb-1"><i class="bi bi-clock text-warning me-1"></i>Check-in : à partir de 14h00</p>
+                    <p class="small text-muted mb-0"><i class="bi bi-box-arrow-right text-warning me-1"></i>Check-out : avant 12h00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h6 class="text-white">Hôtel Prestige</h6>
+                <p class="text-white-50 small">Luxe, confort et élégance au cœur de Yaoundé, Cameroun.</p>
+                <div class="social-links mt-3">
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="text-white">Navigation</h6>
+                <a href="index.html">Accueil</a>
+                <a href="chambres.html">Nos Chambres</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="contact.html">Contact</a>
+                <a href="reservation.html">Réservation</a>
+            </div>
+
+            <div class="col-md-4">
+                <h6 class="text-white">Contact</h6>
+                <p class="text-white-50 small">
+                    <i class="bi bi-geo-alt text-warning me-2"></i>Yaoundé, Cameroun<br>
+                    <i class="bi bi-telephone text-warning me-2"></i>+237 6 99 99 99 99<br>
+                    <i class="bi bi-envelope text-warning me-2"></i>contact@hotelprestige.cm<br>
+                    <i class="bi bi-clock text-warning me-2"></i>Ouvert 24h/24 – 7j/7
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p class="mb-0">&copy; 2026 Hôtel Prestige. Tous droits réservés<br>
+                Créé par
+                <strong>Kevin Tchek</strong>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+    /* Pré-sélection depuis URL params */
+    const params = new URLSearchParams(window.location.search);
+    const chambreParam = params.get('chambre');
+    if (chambreParam) {
+        const sel = document.getElementById('roomType');
+        for (let opt of sel.options) { if (opt.value === chambreParam) { sel.value = chambreParam; break; } }
+        sel.dispatchEvent(new Event('change'));
+    }
+    const arriveeParam = params.get('arrivee');
+    if (arriveeParam) document.getElementById('dateArrivee').value = arriveeParam;
+    const departParam = params.get('depart');
+    if (departParam) document.getElementById('dateDepart').value = departParam;
+
+    /* Mise à jour du récapitulatif étendu */
+    const prices = { standard: 40000, deluxe: 65000, suite: 120000 };
+    const labels = { standard: 'Standard', deluxe: 'Deluxe', suite: 'Suite Royale' };
+
+    function updateSummary() {
+        const key = document.getElementById('roomType').value;
+        const d1  = new Date(document.getElementById('dateArrivee').value);
+        const d2  = new Date(document.getElementById('dateDepart').value);
+        const price = prices[key];
+        const nights = price && d1 && d2 && d2 > d1 ? Math.round((d2-d1)/86400000) : 0;
+        const summary = document.getElementById('priceSummary');
+        const placeholder = document.getElementById('summaryPlaceholder');
+        if (!price || nights < 1) { summary.classList.add('d-none'); placeholder.classList.remove('d-none'); return; }
+        document.getElementById('summaryRoom').textContent = labels[key];
+        document.getElementById('nightCount').textContent = nights + ' nuit' + (nights>1?'s':'');
+        document.getElementById('pricePerNight').textContent = price.toLocaleString('fr-FR') + ' FCFA';
+        document.getElementById('totalPrice').textContent = (nights*price).toLocaleString('fr-FR');
+        summary.classList.remove('d-none');
+        placeholder.classList.add('d-none');
+    }
+
+    document.getElementById('roomType').addEventListener('change', updateSummary);
+    document.getElementById('dateArrivee').addEventListener('change', updateSummary);
+    document.getElementById('dateDepart').addEventListener('change', updateSummary);
+    updateSummary();
+</script>
+</body>
+</html>
