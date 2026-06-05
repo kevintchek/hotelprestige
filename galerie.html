@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galerie photos de l'Hôtel Prestige — chambres, piscine, restaurant et plus.">
+    <title>Galerie | Hôtel Prestige</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=1.1">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">Hôtel Prestige</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link " href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="chambres.html">Chambres</a></li>
+                <li class="nav-item"><a class="nav-link active" href="galerie.html">Galerie</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-warning fw-semibold px-3" href="reservation.html">
+                        Réserver
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-small">
+    <div style="position:relative;z-index:2;text-align:center">
+        <h1 class="display-5 fw-bold">Notre Galerie</h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center mb-0">
+                <li class="breadcrumb-item"><a href="index.html" class="text-white">Accueil</a></li>
+                <li class="breadcrumb-item active text-white">Galerie</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<!-- FILTRES GALERIE -->
+<section class="py-3 bg-light border-bottom sticky-top" style="top:56px;z-index:100">
+    <div class="container text-center">
+        <div class="btn-group flex-wrap gap-1">
+            <button class="btn btn-warning btn-sm fw-semibold gal-filter active" data-cat="all">Tout</button>
+            <button class="btn btn-outline-dark btn-sm gal-filter" data-cat="chambres">Chambres</button>
+            <button class="btn btn-outline-dark btn-sm gal-filter" data-cat="restaurant">Restaurant</button>
+            <button class="btn btn-outline-dark btn-sm gal-filter" data-cat="piscine">Piscine</button>
+            <button class="btn btn-outline-dark btn-sm gal-filter" data-cat="exterieur">Extérieur</button>
+        </div>
+    </div>
+</section>
+
+<!-- GALERIE -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-3" id="gallery">
+
+            <!-- Images utilisant Unsplash comme fallback élégant -->
+            <div class="col-md-4 col-6 gal-item" data-cat="chambres">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/1.webp" type="image/webp">
+  <img src="assets/images/gallery/1.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500'"
+                         alt="Chambre Standard"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="chambres">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/2.webp" type="image/webp">
+  <img src="assets/images/gallery/2.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1590490360182-c33d57733427?w=500'"
+                         alt="Chambre Deluxe"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="chambres">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/3.webp" type="image/webp">
+  <img src="assets/images/gallery/3.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=500'"
+                         alt="Suite Royale"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="restaurant">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/4.webp" type="image/webp">
+  <img src="assets/images/gallery/4.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500'"
+                         alt="Restaurant"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="restaurant">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/5.webp" type="image/webp">
+  <img src="assets/images/gallery/5.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500'"
+                         alt="Cuisine"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="piscine">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/6.webp" type="image/webp">
+  <img src="assets/images/gallery/6.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1551918120-9739cb430c6d?w=500'"
+                         alt="Piscine"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="piscine">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/7.webp" type="image/webp">
+  <img src="assets/images/gallery/7.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=500'"
+                         alt="Espace détente"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="exterieur">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/8.webp" type="image/webp">
+  <img src="assets/images/gallery/8.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500'"
+                         alt="Façade"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+            <div class="col-md-4 col-6 gal-item" data-cat="exterieur">
+                <div class="gallery-item">
+                    <picture>
+  <source srcset="assets/images/gallery/9.webp" type="image/webp">
+  <img src="assets/images/gallery/9.jpg"
+                         onerror="this.src='https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=500'"
+                         alt="Hall"
+</picture>
+                    <div class="overlay"><i class="bi bi-zoom-in"></i></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="py-4 bg-dark text-center">
+    <div class="container">
+        <h4 class="fw-bold text-white mb-2">Envie de vivre l'expérience ?</h4>
+        <a href="reservation.html" class="btn btn-warning px-4 fw-semibold">
+            Réserver maintenant
+        </a>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h6 class="text-white">Hôtel Prestige</h6>
+                <p class="text-white-50 small">Luxe, confort et élégance au cœur de Yaoundé, Cameroun.</p>
+                <div class="social-links mt-3">
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="text-white">Navigation</h6>
+                <a href="index.html">Accueil</a>
+                <a href="chambres.html">Nos Chambres</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="contact.html">Contact</a>
+                <a href="reservation.html">Réservation</a>
+            </div>
+
+            <div class="col-md-4">
+                <h6 class="text-white">Contact</h6>
+                <p class="text-white-50 small">
+                    <i class="bi bi-geo-alt text-warning me-2"></i>Yaoundé, Cameroun<br>
+                    <i class="bi bi-telephone text-warning me-2"></i>+237 6 99 99 99 99<br>
+                    <i class="bi bi-envelope text-warning me-2"></i>contact@hotelprestige.cm<br>
+                    <i class="bi bi-clock text-warning me-2"></i>Ouvert 24h/24 – 7j/7
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p class="mb-0">&copy; 2026 Hôtel Prestige. Tous droits réservés<br>
+                Créé par
+                <strong>Kevin Tchek</strong>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" title="Haut de page"><i class="bi bi-arrow-up"></i></button>
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+    /* Filtre galerie */
+    document.querySelectorAll('.gal-filter').forEach(btn => {
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('.gal-filter').forEach(b => { b.classList.remove('active','btn-warning'); b.classList.add('btn-outline-dark'); });
+            this.classList.add('active','btn-warning'); this.classList.remove('btn-outline-dark');
+            const cat = this.dataset.cat;
+            document.querySelectorAll('.gal-item').forEach(item => {
+                item.style.display = (cat === 'all' || item.dataset.cat === cat) ? '' : 'none';
+            });
+        });
+    });
+
+    /* Lightbox sur clic image */
+    document.querySelectorAll('.gallery-item').forEach(item => {
+        item.addEventListener('click', () => {
+            const img = item.querySelector('img');
+            openLightbox(img.src, img.alt);
+        });
+    });
+</script>
+</body>
+</html>
