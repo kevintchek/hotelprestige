@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez nos chambres Standard, Deluxe et Suite Royale à l'Hôtel Prestige de Yaoundé.">
+    <title>Chambres | Hôtel Prestige</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css?v=1.1">
+    
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">Hôtel Prestige</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link " href="index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link active" href="chambres.html">Chambres</a></li>
+                <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3">
+                    <a class="btn btn-warning fw-semibold px-3" href="reservation.html">
+                        Réserver
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-small">
+    <div style="position:relative;z-index:2;text-align:center">
+        <h1 class="display-5 fw-bold">Nos Chambres</h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center mb-0">
+                <li class="breadcrumb-item"><a href="index.html" class="text-white">Accueil</a></li>
+                <li class="breadcrumb-item active text-white">Chambres</li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<!-- FILTRES -->
+<section class="py-3 bg-light border-bottom sticky-top" style="top:56px; z-index:100">
+    <div class="container text-center">
+        <div class="btn-group flex-wrap gap-1" role="group">
+            <button class="btn btn-warning btn-sm fw-semibold filter-btn active" data-filter="all">Toutes</button>
+            <button class="btn btn-outline-dark btn-sm filter-btn" data-filter="standard">Standard</button>
+            <button class="btn btn-outline-dark btn-sm filter-btn" data-filter="deluxe">Deluxe</button>
+            <button class="btn btn-outline-dark btn-sm filter-btn" data-filter="suite">Suite</button>
+        </div>
+    </div>
+</section>
+
+<!-- CHAMBRES -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4" id="roomList">
+
+            <!-- Standard -->
+            <div class="col-lg-4 room-item" data-type="standard">
+                <div class="card room-card shadow h-100">
+                    <picture>
+  <source srcset="assets/images/room1.webp" type="image/webp">
+  <img src="assets/images/room1.jpg" class="card-img-top" alt="Chambre Standard"
+                         onerror="this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600'"
+</picture>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="fw-semibold">Chambre Standard</h5>
+                        <p class="text-muted small">Idéale pour un séjour simple et confortable avec tous les essentiels.</p>
+                        <ul class="list-unstyled small mb-3">
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Lit double (160×200)</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Wi-Fi gratuit</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Climatisation</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>TV écran plat</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Salle de bain privée</li>
+                        </ul>
+                        <div class="d-flex align-items-center justify-content-between mt-auto mb-3">
+                            <p class="price mb-0">40 000 FCFA <small class="text-muted fw-normal">/nuit</small></p>
+                            <span class="badge bg-success">Disponible</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-dark flex-fill" data-bs-toggle="modal" data-bs-target="#modal1">
+                                Détails
+                            </button>
+                            <a href="reservation.html?chambre=standard" class="btn btn-dark flex-fill">
+                                Réserver
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deluxe -->
+            <div class="col-lg-4 room-item" data-type="deluxe">
+                <div class="card room-card shadow h-100 border-warning border-2">
+                    <div class="position-relative">
+                        <picture>
+  <source srcset="assets/images/room2.webp" type="image/webp">
+  <img src="assets/images/room2.jpg" class="card-img-top" alt="Chambre Deluxe"
+                             onerror="this.src='https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600'"
+</picture>
+                        <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-2 fs-6">⭐ Populaire</span>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="fw-semibold">Chambre Deluxe</h5>
+                        <p class="text-muted small">Confort supérieur avec vue panoramique et services haut de gamme.</p>
+                        <ul class="list-unstyled small mb-3">
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Lit king size (180×200)</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Balcon privé</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Mini bar</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Coffre-fort personnel</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Service chambre 24h</li>
+                        </ul>
+                        <div class="d-flex align-items-center justify-content-between mt-auto mb-3">
+                            <p class="price mb-0">65 000 FCFA <small class="text-muted fw-normal">/nuit</small></p>
+                            <span class="badge bg-success">Disponible</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-dark flex-fill" data-bs-toggle="modal" data-bs-target="#modal2">
+                                Détails
+                            </button>
+                            <a href="reservation.html?chambre=deluxe" class="btn btn-dark flex-fill">
+                                Réserver
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suite -->
+            <div class="col-lg-4 room-item" data-type="suite">
+                <div class="card room-card shadow h-100">
+                    <picture>
+  <source srcset="assets/images/room3.webp" type="image/webp">
+  <img src="assets/images/room3.jpg" class="card-img-top" alt="Suite Royale"
+                         onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600'"
+</picture>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="fw-semibold">Suite Royale</h5>
+                        <p class="text-muted small">Luxe ultime avec salon privé, jacuzzi et service VIP dédié.</p>
+                        <ul class="list-unstyled small mb-3">
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Salon privé</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Jacuzzi privatif</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Majordome personnel</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Terrasse panoramique</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Petit-déjeuner inclus</li>
+                        </ul>
+                        <div class="d-flex align-items-center justify-content-between mt-auto mb-3">
+                            <p class="price mb-0">120 000 FCFA <small class="text-muted fw-normal">/nuit</small></p>
+                            <span class="badge bg-success">Disponible</span>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-dark flex-fill" data-bs-toggle="modal" data-bs-target="#modal3">
+                                Détails
+                            </button>
+                            <a href="reservation.html?chambre=suite" class="btn btn-dark flex-fill">
+                                Réserver
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- POLITIQUE -->
+<section class="py-4 bg-light">
+    <div class="container">
+        <div class="row g-3 text-center">
+            <div class="col-md-3 col-6">
+                <i class="bi bi-clock text-warning fs-3"></i>
+                <p class="small mt-2 mb-0"><strong>Check-in</strong><br>À partir de 14h00</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <i class="bi bi-box-arrow-right text-warning fs-3"></i>
+                <p class="small mt-2 mb-0"><strong>Check-out</strong><br>Avant 12h00</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <i class="bi bi-cash text-warning fs-3"></i>
+                <p class="small mt-2 mb-0"><strong>Paiement</strong><br>Espèces, Virement, Mobile Money</p>
+            </div>
+            <div class="col-md-3 col-6">
+                <i class="bi bi-x-circle text-warning fs-3"></i>
+                <p class="small mt-2 mb-0"><strong>Annulation</strong><br>Gratuite 48h avant</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL Standard -->
+<div class="modal fade" id="modal1" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header border-0">
+                <h5 class="modal-title fw-bold">Chambre Standard</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <picture>
+  <source srcset="assets/images/room1.webp" type="image/webp">
+  <img src="assets/images/room1.jpg" class="img-fluid rounded mb-3 w-100" style="max-height:350px;object-fit:cover"
+                     onerror="this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800'"
+</picture>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6 class="fw-semibold">Description</h6>
+                        <p class="small text-muted">Chambre confortable de 25m² avec tout l'essentiel pour un séjour agréable. Idéale pour les voyageurs d'affaires ou les couples.</p>
+                        <h6 class="fw-semibold mt-3">Équipements</h6>
+                        <ul class="list-unstyled small">
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Lit double 160×200 cm</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Wi-Fi haut débit gratuit</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Climatisation réversible</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>TV 40" écran plat</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Salle de bain avec douche</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Produits d'accueil</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light rounded p-3">
+                            <h6 class="fw-semibold">Tarifs</h6>
+                            <p class="display-6 fw-bold text-warning mb-1">40 000 <small class="fs-6">FCFA</small></p>
+                            <p class="text-muted small">par nuit, par chambre</p>
+                            <hr>
+                            <p class="small mb-1"><i class="bi bi-people me-1"></i>Capacité : 2 personnes</p>
+                            <p class="small mb-1"><i class="bi bi-rulers me-1"></i>Surface : 25 m²</p>
+                            <p class="small mb-0"><i class="bi bi-building me-1"></i>Étages 1 à 3</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer border-0">
+                <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Fermer</button>
+                <a href="reservation.html?chambre=standard" class="btn btn-warning fw-semibold">
+                    <i class="bi bi-calendar-check me-1"></i>Réserver cette chambre
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL Deluxe -->
+<div class="modal fade" id="modal2" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header border-0">
+                <h5 class="modal-title fw-bold">Chambre Deluxe</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <picture>
+  <source srcset="assets/images/room2.webp" type="image/webp">
+  <img src="assets/images/room2.jpg" class="img-fluid rounded mb-3 w-100" style="max-height:350px;object-fit:cover"
+                     onerror="this.src='https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800'"
+</picture>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6 class="fw-semibold">Description</h6>
+                        <p class="small text-muted">Suite spacieuse de 40m² avec balcon et vue panoramique. Un confort supérieur pour une expérience mémorable.</p>
+                        <h6 class="fw-semibold mt-3">Équipements</h6>
+                        <ul class="list-unstyled small">
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Lit king size 180×200 cm</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Balcon privé avec vue</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Mini bar</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Coffre-fort personnel</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Service chambre 24h/24</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Baignoire + douche séparée</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light rounded p-3">
+                            <h6 class="fw-semibold">Tarifs</h6>
+                            <p class="display-6 fw-bold text-warning mb-1">65 000 <small class="fs-6">FCFA</small></p>
+                            <p class="text-muted small">par nuit, par chambre</p>
+                            <hr>
+                            <p class="small mb-1"><i class="bi bi-people me-1"></i>Capacité : 2-3 personnes</p>
+                            <p class="small mb-1"><i class="bi bi-rulers me-1"></i>Surface : 40 m²</p>
+                            <p class="small mb-0"><i class="bi bi-building me-1"></i>Étages 4 à 6</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer border-0">
+                <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Fermer</button>
+                <a href="reservation.html?chambre=deluxe" class="btn btn-warning fw-semibold">
+                    <i class="bi bi-calendar-check me-1"></i>Réserver cette chambre
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MODAL Suite -->
+<div class="modal fade" id="modal3" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header border-0">
+                <h5 class="modal-title fw-bold">Suite Royale</h5>
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <picture>
+  <source srcset="assets/images/room3.webp" type="image/webp">
+  <img src="assets/images/room3.jpg" class="img-fluid rounded mb-3 w-100" style="max-height:350px;object-fit:cover"
+                     onerror="this.src='https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800'"
+</picture>
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6 class="fw-semibold">Description</h6>
+                        <p class="small text-muted">Suite palatiale de 80m² avec salon séparé, terrasse panoramique et tous les services VIP. L'excellence absolue.</p>
+                        <h6 class="fw-semibold mt-3">Équipements</h6>
+                        <ul class="list-unstyled small">
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Salon privé avec canapé</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Jacuzzi privatif</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Majordome personnel</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Terrasse panoramique</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Petit-déjeuner inclus</li>
+                            <li><i class="bi bi-check-circle-fill text-warning me-2"></i>Bar bien équipé</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bg-light rounded p-3">
+                            <h6 class="fw-semibold">Tarifs</h6>
+                            <p class="display-6 fw-bold text-warning mb-1">120 000 <small class="fs-6">FCFA</small></p>
+                            <p class="text-muted small">par nuit, par chambre</p>
+                            <hr>
+                            <p class="small mb-1"><i class="bi bi-people me-1"></i>Capacité : 2-4 personnes</p>
+                            <p class="small mb-1"><i class="bi bi-rulers me-1"></i>Surface : 80 m²</p>
+                            <p class="small mb-0"><i class="bi bi-building me-1"></i>Dernier étage</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer border-0">
+                <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Fermer</button>
+                <a href="reservation.html?chambre=suite" class="btn btn-warning fw-semibold">
+                    <i class="bi bi-calendar-check me-1"></i>Réserver cette suite
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <h6 class="text-white">Hôtel Prestige</h6>
+                <p class="text-white-50 small">Luxe, confort et élégance au cœur de Yaoundé, Cameroun.</p>
+                <div class="social-links mt-3">
+                    <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="text-white">Navigation</h6>
+                <a href="index.html">Accueil</a>
+                <a href="chambres.html">Nos Chambres</a>
+                <a href="galerie.html">Galerie</a>
+                <a href="contact.html">Contact</a>
+                <a href="reservation.html">Réservation</a>
+            </div>
+
+            <div class="col-md-4">
+                <h6 class="text-white">Contact</h6>
+                <p class="text-white-50 small">
+                    <i class="bi bi-geo-alt text-warning me-2"></i>Yaoundé, Cameroun<br>
+                    <i class="bi bi-telephone text-warning me-2"></i>+237 6 99 99 99 99<br>
+                    <i class="bi bi-envelope text-warning me-2"></i>contact@hotelprestige.cm<br>
+                    <i class="bi bi-clock text-warning me-2"></i>Ouvert 24h/24 – 7j/7
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p class="mb-0">&copy; 2026 Hôtel Prestige. Tous droits réservés<br>
+                Créé par
+                <strong>Kevin Tchek</strong>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" title="Haut de page"><i class="bi bi-arrow-up"></i></button>
+<div class="toast-container position-fixed bottom-0 end-0 p-3" id="toastContainer"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+    /* Filtre chambres */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active','btn-warning'));
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.add('btn-outline-dark'));
+            this.classList.add('active','btn-warning');
+            this.classList.remove('btn-outline-dark');
+            const filter = this.dataset.filter;
+            document.querySelectorAll('.room-item').forEach(item => {
+                item.style.display = (filter === 'all' || item.dataset.type === filter) ? '' : 'none';
+            });
+        });
+    });
+</script> 
+</body>
+</html>
